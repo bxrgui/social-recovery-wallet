@@ -1,0 +1,87 @@
+html {
+  --wallet-accent: #0f6b5c;
+  --wallet-ink: #18211f;
+  --wallet-muted: #55625f;
+  --wallet-line: #dce4e1;
+  --wallet-page: #f3f6f5;
+
+  --lumo-primary-color: var(--wallet-accent);
+  --lumo-primary-color-50pct: rgba(15, 107, 92, 0.5);
+  --lumo-primary-color-10pct: rgba(15, 107, 92, 0.1);
+  --lumo-primary-text-color: var(--wallet-accent);
+  --lumo-body-text-color: var(--wallet-ink);
+  --lumo-header-text-color: var(--wallet-ink);
+  --lumo-secondary-text-color: var(--wallet-muted);
+  --lumo-border-radius-m: 6px;
+}
+
+body {
+  background: var(--wallet-page);
+}
+
+.wallet-view {
+  max-width: 480px;
+  margin: 0 auto;
+  padding-top: var(--lumo-space-xl);
+}
+
+.wallet-title {
+  margin: 0 0 var(--lumo-space-s);
+  font-size: 1.75rem;
+}
+
+.wallet-card {
+  width: 100%;
+  box-sizing: border-box;
+  padding: var(--lumo-space-l);
+  background: #ffffff;
+  border: 1px solid var(--wallet-line);
+  border-radius: 10px;
+}
+
+.wallet-card vaadin-button[theme~="primary"] {
+  margin-top: var(--lumo-space-m);
+}
+
+.wallet-info {
+  margin: 0 0 var(--lumo-space-s);
+  line-height: 1.5;
+  color: var(--wallet-muted);
+}
+
+.wallet-testnet {
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--wallet-line);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: var(--wallet-muted);
+}
+
+.wallet-balance-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 0.4rem 0 var(--lumo-space-m);
+}
+
+.wallet-balance {
+  font-size: 2.5rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.wallet-address {
+  font-size: 0.8rem;
+  color: var(--wallet-muted);
+  overflow-wrap: anywhere;
+}
+
+.wallet-actions {
+  display: flex;
+  gap: var(--lumo-space-s);
+  width: 100%;
+}
+
+.wallet-actions vaadin-button:first-child {
+  flex: 1;
+}

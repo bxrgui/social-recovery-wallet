@@ -1,0 +1,18 @@
+target/
+node_modules/
+node/
+frontend/generated/
+package.json
+package-lock.json
+tsconfig.json
+types.d.ts
+vite.config.ts
+vite.generated.ts
+.idea/
+.vscode/
+.DS_Store
+__MACOSX/
+
+# Wallets and recovery parts created when running the app: never commit these
+data/
+server_storage/
