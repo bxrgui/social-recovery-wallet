@@ -25,6 +25,10 @@ If the owner forgets the passkey:
 3. **It compares this address with the wallet's address.** Shamir's scheme can't detect wrong parts: it returns a wrong key instead of an error. Without this check, a mistake could overwrite a good wallet.
 4. If they match, the key is encrypted with a new passkey and replaces the old file in one atomic step.
 
+| Wallet | Recovery refused: these parts belong to another wallet |
+|---|---|
+| ![Wallet page with the balance, the address and the send button](docs/wallet.png) | ![Recovery form with an error saying that nothing was changed](docs/recovery-refused.png) |
+
 ## Run it
 
 You need Java 17 and Maven.

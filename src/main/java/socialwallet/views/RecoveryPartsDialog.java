@@ -4,7 +4,7 @@ import com.vaadin.flow.component.button.Button;
 import com.vaadin.flow.component.button.ButtonVariant;
 import com.vaadin.flow.component.dialog.Dialog;
 import com.vaadin.flow.component.html.Paragraph;
-import com.vaadin.flow.component.textfield.TextField;
+import com.vaadin.flow.component.textfield.TextArea;
 import socialwallet.recovery.RecoveryParts;
 
 /**
@@ -39,8 +39,8 @@ class RecoveryPartsDialog extends Dialog {
         });
     }
 
-    private static TextField part(String label, String value) {
-        TextField field = new TextField(label);
+    private static TextArea part(String label, String value) {
+        TextArea field = new TextArea(label);
         field.setValue(value);
         field.setReadOnly(true);
         field.setWidthFull();
